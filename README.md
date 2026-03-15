@@ -9,6 +9,9 @@
 
 ---
 
+![Image](https://github.com/user-attachments/assets/2c0a1667-a3f2-43f4-9c59-7ac5c6170083)
+
+---
 # 📺 Project Tutorial Source
 
 This project was created by following the Power BI tutorial from the YouTube video below:
